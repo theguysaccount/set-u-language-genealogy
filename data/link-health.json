@@ -1,11 +1,11 @@
 {
- "checked": "2026-11-24",
+ "checked": "2026-12-02",
  "summary": {
   "total": 600,
-  "ok": 365,
-  "blocked": 215,
-  "unreachable": 12,
-  "broken": 8
+  "ok": 343,
+  "blocked": 217,
+  "unreachable": 11,
+  "broken": 29
  },
  "results": [
   {
@@ -713,10 +713,10 @@
    "keys": [
     "tio-saenz-old-english-weak-verbs"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "ECONNRESET",
-   "since": "2026-11-22"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://dictionary.choctaw.org/en/word?word=Bo%CC%81k",
@@ -813,10 +813,10 @@
    "keys": [
     "drw-hetzen"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "since": "2026-11-24"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://dsae.co.za/entry/ubuntu/e07415",
@@ -1023,10 +1023,10 @@
    "keys": [
     "fwb-hetzen"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "ERR_TLS_CERT_ALTNAME_INVALID",
+   "since": "2026-12-02"
   },
   {
    "url": "https://gallica.bnf.fr/ark:/12148/bpt6k1280391q",
@@ -1253,30 +1253,30 @@
    "keys": [
     "lexicon-poeticum-fja"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "broken",
+   "http": 503,
    "error": "",
-   "since": null
+   "since": "2026-12-02"
   },
   {
    "url": "https://lexiconpoeticum.org/gefin/q.php?p=lp/words/word/20608",
    "keys": [
     "lexicon-poeticum-fjandi"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "broken",
+   "http": 503,
    "error": "",
-   "since": null
+   "since": "2026-12-02"
   },
   {
    "url": "https://lexiconpoeticum.org/gefin/q.php?p=lp/words/word/32430",
    "keys": [
     "lexicon-poeticum-hata"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "broken",
+   "http": 503,
    "error": "",
-   "since": null
+   "since": "2026-12-02"
   },
   {
    "url": "https://link.springer.com/chapter/10.1007/978-94-011-9022-0_2",
@@ -1764,130 +1764,130 @@
    "keys": [
     "onp-fjandi-akr22"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "broken",
+   "http": 503,
    "error": "",
-   "since": null
+   "since": "2026-12-02"
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?c249803",
    "keys": [
     "onp-prosper-hatr-scorn"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "broken",
+   "http": 503,
    "error": "",
-   "since": null
+   "since": "2026-12-02"
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?c265665",
    "keys": [
     "onp-hata-pall-216"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "broken",
+   "http": 503,
    "error": "",
-   "since": null
+   "since": "2026-12-02"
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?c265666",
    "keys": [
     "onp-hata-homisl-89v20"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "broken",
+   "http": 503,
    "error": "",
-   "since": null
+   "since": "2026-12-02"
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?c265750",
    "keys": [
     "onp-hata-di-vi-242"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "broken",
+   "http": 503,
    "error": "",
-   "since": null
+   "since": "2026-12-02"
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?c265758",
    "keys": [
     "onp-hata-mork-103"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "broken",
+   "http": 503,
    "error": "",
-   "since": null
+   "since": "2026-12-02"
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?c268129",
    "keys": [
     "onp-elucidarius-hatr"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "broken",
+   "http": 503,
    "error": "",
-   "since": null
+   "since": "2026-12-02"
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?c818600",
    "keys": [
     "onp-hata-ragn-136"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "broken",
+   "http": 503,
    "error": "",
-   "since": null
+   "since": "2026-12-02"
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?m448",
    "keys": [
     "holm-perg-15-89v-hata"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "broken",
+   "http": 503,
    "error": "",
-   "since": null
+   "since": "2026-12-02"
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?m6991",
    "keys": [
     "handrit-am-674-a-4"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "broken",
+   "http": 503,
    "error": "",
-   "since": null
+   "since": "2026-12-02"
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?o112056",
    "keys": [
     "onp-hatr-masculine"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "broken",
+   "http": 503,
    "error": "",
-   "since": null
+   "since": "2026-12-02"
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?o20912",
    "keys": [
     "onp-fja"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "broken",
+   "http": 503,
    "error": "",
-   "since": null
+   "since": "2026-12-02"
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?o21062",
    "keys": [
     "onp-fjandi"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "broken",
+   "http": 503,
    "error": "",
-   "since": null
+   "since": "2026-12-02"
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?o24283",
@@ -1897,30 +1897,30 @@
     "fritzner-fraendi",
     "zoega-fraendi"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "broken",
+   "http": 503,
    "error": "",
-   "since": null
+   "since": "2026-12-02"
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?o31879",
    "keys": [
     "onp-hata"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "broken",
+   "http": 503,
    "error": "",
-   "since": null
+   "since": "2026-12-02"
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?o31909",
    "keys": [
     "onp-hatr-neuter"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "broken",
+   "http": 503,
    "error": "",
-   "since": null
+   "since": "2026-12-02"
   },
   {
    "url": "https://oqaasileriffik.gl/en/qajaq-terms/",
@@ -2117,8 +2117,8 @@
    "keys": [
     "peru-minedu-quechua-llama"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "blocked",
+   "http": 403,
    "error": "",
    "since": null
   },
@@ -2227,20 +2227,20 @@
    "keys": [
     "skaldic-teaching-hymiskvida"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "broken",
+   "http": 503,
    "error": "",
-   "since": null
+   "since": "2026-12-02"
   },
   {
    "url": "https://skaldic.org/m.php?p=teachtext&i=2725",
    "keys": [
     "skaldic-teaching-skirnismal"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "broken",
+   "http": 503,
    "error": "",
-   "since": null
+   "since": "2026-12-02"
   },
   {
    "url": "https://slowniketymologiczny.uw.edu.pl/entry/126",
@@ -2448,10 +2448,10 @@
    "keys": [
     "bmz-hazze"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "since": "2026-12-02"
   },
   {
    "url": "https://woerterbuchnetz.de/?sigle=DWB&lemid=F02122",
@@ -3358,7 +3358,7 @@
    ],
    "status": "unreachable",
    "http": 0,
-   "error": "ECONNRESET",
+   "error": "UND_ERR_CONNECT_TIMEOUT",
    "since": "2026-11-22"
   },
   {
@@ -3516,8 +3516,8 @@
    "keys": [
     "erara-harris-lexicon-1704"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "blocked",
+   "http": 403,
    "error": "",
    "since": null
   },
@@ -5756,10 +5756,10 @@
    "keys": [
     "uppsala-codex-argenteus-history"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "redirect count exceeded",
-   "since": "2026-11-22"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://www.voluspa.org/literal/lokasenna.htm",
