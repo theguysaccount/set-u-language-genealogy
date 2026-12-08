@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-02",
+ "checked": "2026-12-08",
  "summary": {
   "total": 600,
-  "ok": 343,
+  "ok": 369,
   "blocked": 217,
-  "unreachable": 11,
-  "broken": 29
+  "unreachable": 7,
+  "broken": 7
  },
  "results": [
   {
@@ -713,10 +713,10 @@
    "keys": [
     "tio-saenz-old-english-weak-verbs"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "ECONNRESET",
+   "since": "2026-12-08"
   },
   {
    "url": "https://dictionary.choctaw.org/en/word?word=Bo%CC%81k",
@@ -733,29 +733,29 @@
    "keys": [
     "edil-cais-love-hate"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "ECONNRESET",
-   "since": "2026-11-22"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://dil.ie/7956",
    "keys": [
     "edil-cais-eye"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "ECONNRESET",
-   "since": "2026-11-22"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://dil.ie/about",
    "keys": [
     "edil-about-method"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "ECONNRESET",
+   "status": "broken",
+   "http": 404,
+   "error": "",
    "since": "2026-11-22"
   },
   {
@@ -833,8 +833,8 @@
    "keys": [
     "galis-2017-mycenae"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "blocked",
+   "http": 429,
    "error": "",
    "since": null
   },
@@ -1203,10 +1203,10 @@
    "keys": [
     "ylikoski-kiuas"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "since": "2026-12-08"
   },
   {
    "url": "https://kotus.fi/sana/sauna/",
@@ -1253,30 +1253,30 @@
    "keys": [
     "lexicon-poeticum-fja"
    ],
-   "status": "broken",
-   "http": 503,
+   "status": "ok",
+   "http": 200,
    "error": "",
-   "since": "2026-12-02"
+   "since": null
   },
   {
    "url": "https://lexiconpoeticum.org/gefin/q.php?p=lp/words/word/20608",
    "keys": [
     "lexicon-poeticum-fjandi"
    ],
-   "status": "broken",
-   "http": 503,
+   "status": "ok",
+   "http": 200,
    "error": "",
-   "since": "2026-12-02"
+   "since": null
   },
   {
    "url": "https://lexiconpoeticum.org/gefin/q.php?p=lp/words/word/32430",
    "keys": [
     "lexicon-poeticum-hata"
    ],
-   "status": "broken",
-   "http": 503,
+   "status": "ok",
+   "http": 200,
    "error": "",
-   "since": "2026-12-02"
+   "since": null
   },
   {
    "url": "https://link.springer.com/chapter/10.1007/978-94-011-9022-0_2",
@@ -1764,130 +1764,130 @@
    "keys": [
     "onp-fjandi-akr22"
    ],
-   "status": "broken",
-   "http": 503,
+   "status": "ok",
+   "http": 200,
    "error": "",
-   "since": "2026-12-02"
+   "since": null
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?c249803",
    "keys": [
     "onp-prosper-hatr-scorn"
    ],
-   "status": "broken",
-   "http": 503,
+   "status": "ok",
+   "http": 200,
    "error": "",
-   "since": "2026-12-02"
+   "since": null
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?c265665",
    "keys": [
     "onp-hata-pall-216"
    ],
-   "status": "broken",
-   "http": 503,
+   "status": "ok",
+   "http": 200,
    "error": "",
-   "since": "2026-12-02"
+   "since": null
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?c265666",
    "keys": [
     "onp-hata-homisl-89v20"
    ],
-   "status": "broken",
-   "http": 503,
+   "status": "ok",
+   "http": 200,
    "error": "",
-   "since": "2026-12-02"
+   "since": null
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?c265750",
    "keys": [
     "onp-hata-di-vi-242"
    ],
-   "status": "broken",
-   "http": 503,
+   "status": "ok",
+   "http": 200,
    "error": "",
-   "since": "2026-12-02"
+   "since": null
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?c265758",
    "keys": [
     "onp-hata-mork-103"
    ],
-   "status": "broken",
-   "http": 503,
+   "status": "ok",
+   "http": 200,
    "error": "",
-   "since": "2026-12-02"
+   "since": null
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?c268129",
    "keys": [
     "onp-elucidarius-hatr"
    ],
-   "status": "broken",
-   "http": 503,
+   "status": "ok",
+   "http": 200,
    "error": "",
-   "since": "2026-12-02"
+   "since": null
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?c818600",
    "keys": [
     "onp-hata-ragn-136"
    ],
-   "status": "broken",
-   "http": 503,
+   "status": "ok",
+   "http": 200,
    "error": "",
-   "since": "2026-12-02"
+   "since": null
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?m448",
    "keys": [
     "holm-perg-15-89v-hata"
    ],
-   "status": "broken",
-   "http": 503,
+   "status": "ok",
+   "http": 200,
    "error": "",
-   "since": "2026-12-02"
+   "since": null
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?m6991",
    "keys": [
     "handrit-am-674-a-4"
    ],
-   "status": "broken",
-   "http": 503,
+   "status": "ok",
+   "http": 200,
    "error": "",
-   "since": "2026-12-02"
+   "since": null
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?o112056",
    "keys": [
     "onp-hatr-masculine"
    ],
-   "status": "broken",
-   "http": 503,
+   "status": "ok",
+   "http": 200,
    "error": "",
-   "since": "2026-12-02"
+   "since": null
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?o20912",
    "keys": [
     "onp-fja"
    ],
-   "status": "broken",
-   "http": 503,
+   "status": "ok",
+   "http": 200,
    "error": "",
-   "since": "2026-12-02"
+   "since": null
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?o21062",
    "keys": [
     "onp-fjandi"
    ],
-   "status": "broken",
-   "http": 503,
+   "status": "ok",
+   "http": 200,
    "error": "",
-   "since": "2026-12-02"
+   "since": null
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?o24283",
@@ -1897,30 +1897,30 @@
     "fritzner-fraendi",
     "zoega-fraendi"
    ],
-   "status": "broken",
-   "http": 503,
+   "status": "ok",
+   "http": 200,
    "error": "",
-   "since": "2026-12-02"
+   "since": null
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?o31879",
    "keys": [
     "onp-hata"
    ],
-   "status": "broken",
-   "http": 503,
+   "status": "ok",
+   "http": 200,
    "error": "",
-   "since": "2026-12-02"
+   "since": null
   },
   {
    "url": "https://onp.ku.dk/onp/onp.php?o31909",
    "keys": [
     "onp-hatr-neuter"
    ],
-   "status": "broken",
-   "http": 503,
+   "status": "ok",
+   "http": 200,
    "error": "",
-   "since": "2026-12-02"
+   "since": null
   },
   {
    "url": "https://oqaasileriffik.gl/en/qajaq-terms/",
@@ -1977,10 +1977,10 @@
    "keys": [
     "pollex-tapu"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "CERT_HAS_EXPIRED",
-   "since": "2026-11-22"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://quod.lib.umich.edu/c/cme/rollewks/1%3A1?rgn=div1%3Bview%3Dfulltext",
@@ -2227,20 +2227,20 @@
    "keys": [
     "skaldic-teaching-hymiskvida"
    ],
-   "status": "broken",
-   "http": 503,
+   "status": "ok",
+   "http": 200,
    "error": "",
-   "since": "2026-12-02"
+   "since": null
   },
   {
    "url": "https://skaldic.org/m.php?p=teachtext&i=2725",
    "keys": [
     "skaldic-teaching-skirnismal"
    ],
-   "status": "broken",
-   "http": 503,
+   "status": "ok",
+   "http": 200,
    "error": "",
-   "since": "2026-12-02"
+   "since": null
   },
   {
    "url": "https://slowniketymologiczny.uw.edu.pl/entry/126",
@@ -2448,10 +2448,10 @@
    "keys": [
     "bmz-hazze"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "since": "2026-12-02"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://woerterbuchnetz.de/?sigle=DWB&lemid=F02122",
@@ -3356,10 +3356,10 @@
    "keys": [
     "edil-ri"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "since": "2026-11-22"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://www.duden.de/rechtschreibung/Feind",
@@ -3516,8 +3516,8 @@
    "keys": [
     "erara-harris-lexicon-1704"
    ],
-   "status": "blocked",
-   "http": 403,
+   "status": "ok",
+   "http": 200,
    "error": "",
    "since": null
   },
@@ -3766,20 +3766,20 @@
    "keys": [
     "clark-hall-hete"
    ],
-   "status": "broken",
-   "http": 503,
+   "status": "ok",
+   "http": 200,
    "error": "",
-   "since": "2026-11-22"
+   "since": null
   },
   {
    "url": "https://www.gutenberg.org/files/50336/50336-h/50336-h.htm",
    "keys": [
     "braune-balg-gothic-grammar-hate-verbs"
    ],
-   "status": "broken",
-   "http": 503,
+   "status": "ok",
+   "http": 200,
    "error": "",
-   "since": "2026-11-22"
+   "since": null
   },
   {
    "url": "https://www.infopedia.pt/dicionarios/lingua-portuguesa/CH%C3%81",
