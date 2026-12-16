@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-08",
+ "checked": "2026-12-16",
  "summary": {
   "total": 600,
-  "ok": 369,
+  "ok": 344,
   "blocked": 217,
-  "unreachable": 7,
-  "broken": 7
+  "unreachable": 31,
+  "broken": 8
  },
  "results": [
   {
@@ -213,100 +213,100 @@
    "keys": [
     "scaife-lsj-etymos"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "ECONNRESET",
+   "since": "2026-12-16"
   },
   {
    "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n57070/",
    "keys": [
     "perseus-atlas-lsj-kedos"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "ECONNRESET",
+   "since": "2026-12-16"
   },
   {
    "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n57073/",
    "keys": [
     "perseus-atlas-lsj-kedo"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "ECONNRESET",
+   "since": "2026-12-16"
   },
   {
    "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionary-entries.atlas_v1:lat.ls.perseus-eng2-n21026/",
    "keys": [
     "ls-hostis"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "ECONNRESET",
+   "since": "2026-12-16"
   },
   {
    "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionaries.v1%3Alsj-n43264/",
    "keys": [
     "scaife-lsj-etetymia"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "ECONNRESET",
+   "since": "2026-12-16"
   },
   {
    "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionaries.v1%3Alsj-n43265/",
    "keys": [
     "scaife-lsj-etetymos"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "ECONNRESET",
+   "since": "2026-12-16"
   },
   {
    "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionaries.v1%3Alsj-n90433/",
    "keys": [
     "perseus-lsj-prosopon"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "ECONNRESET",
+   "since": "2026-12-16"
   },
   {
    "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionary-entries.atlas_v1%3Alat.ls.perseus-eng2-n21059/",
    "keys": [
     "scaife-ls-humilitas"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "ECONNRESET",
+   "since": "2026-12-16"
   },
   {
    "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionary-entries.atlas_v1%3Alat.ls.perseus-eng2-n41625/",
    "keys": [
     "scaife-ls-rex"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "ECONNRESET",
+   "since": "2026-12-16"
   },
   {
    "url": "https://atlas.perseus.tufts.edu/nodes/urn:cts:greekLit:tlg0012.tlg002.perseus-grc2:3.122/",
    "keys": [
     "scaife-cunliffe-eteos"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "ECONNRESET",
+   "since": "2026-12-16"
   },
   {
    "url": "https://awb.saw-leipzig.de/?sigle=AWB&lemid=F00932",
@@ -373,140 +373,140 @@
    "keys": [
     "bosworth-toller-feond"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "since": "2026-12-16"
   },
   {
    "url": "https://bosworthtoller.com/10320",
    "keys": [
     "bosworth-toller-feogan"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "since": "2026-12-16"
   },
   {
    "url": "https://bosworthtoller.com/10363",
    "keys": [
     "bosworth-toller-feon-hate"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "since": "2026-12-16"
   },
   {
    "url": "https://bosworthtoller.com/12314",
    "keys": [
     "bosworth-toller-freon"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "since": "2026-12-16"
   },
   {
    "url": "https://bosworthtoller.com/12316",
    "keys": [
     "bosworth-toller-freond"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "since": "2026-12-16"
   },
   {
    "url": "https://bosworthtoller.com/13997",
    "keys": [
     "bt-gecynd"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "since": "2026-12-16"
   },
   {
    "url": "https://bosworthtoller.com/18957",
    "keys": [
     "bosworth-toller-hete"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "since": "2026-12-16"
   },
   {
    "url": "https://bosworthtoller.com/42433",
    "keys": [
     "bt-cyning"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "since": "2026-12-16"
   },
   {
    "url": "https://bosworthtoller.com/47571",
    "keys": [
     "bt-gecynde"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "since": "2026-12-16"
   },
   {
    "url": "https://bosworthtoller.com/52655",
    "keys": [
     "bosworth-toller-hlaf"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "since": "2026-12-16"
   },
   {
    "url": "https://bosworthtoller.com/5275",
    "keys": [
     "bosworth-toller-bryd"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "since": "2026-12-16"
   },
   {
    "url": "https://bosworthtoller.com/54831",
    "keys": [
     "bt-lufu"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "since": "2026-12-16"
   },
   {
    "url": "https://bosworthtoller.com/6361",
    "keys": [
     "bt-cliewen"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "since": "2026-12-16"
   },
   {
    "url": "https://bosworthtoller.com/7096",
    "keys": [
     "bt-cynn"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "since": "2026-12-16"
   },
   {
    "url": "https://brill.com/display/serial/LEIE",
@@ -713,10 +713,10 @@
    "keys": [
     "tio-saenz-old-english-weak-verbs"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "ECONNRESET",
-   "since": "2026-12-08"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://dictionary.choctaw.org/en/word?word=Bo%CC%81k",
@@ -833,8 +833,8 @@
    "keys": [
     "galis-2017-mycenae"
    ],
-   "status": "blocked",
-   "http": 429,
+   "status": "ok",
+   "http": 200,
    "error": "",
    "since": null
   },
@@ -843,10 +843,10 @@
    "keys": [
     "loureiro-porto-kind-of"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "since": "2026-11-22"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://ebeowulf.uky.edu/",
@@ -1053,10 +1053,10 @@
    "keys": [
     "unam-gdn-ahuacatl"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "since": "2026-12-16"
   },
   {
    "url": "https://gtb.ivdnt.org/iWDB/search?actie=article_content&id=ID42742&wdb=VMNW",
@@ -1203,10 +1203,10 @@
    "keys": [
     "ylikoski-kiuas"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "since": "2026-12-08"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://kotus.fi/sana/sauna/",
@@ -1243,10 +1243,10 @@
    "keys": [
     "vasmer-russian-chay"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "broken",
+   "http": 404,
    "error": "",
-   "since": null
+   "since": "2026-12-16"
   },
   {
    "url": "https://lexiconpoeticum.org/gefin/q.php?p=lp/words/word/20430",
@@ -2137,8 +2137,8 @@
    "keys": [
     "kallio-2008-sauna"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "blocked",
+   "http": 403,
    "error": "",
    "since": null
   },
@@ -2147,10 +2147,10 @@
    "keys": [
     "ayora-estevan-2023-fijands"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "since": "2026-11-22"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://ruj.uj.edu.pl/entities/publication/b7857f75-e4d6-4fe5-a369-4c0f34dcae1e",
@@ -2187,20 +2187,20 @@
    "keys": [
     "scaife-iliad-1-445-kede"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "The operation was aborted due to timeout",
+   "since": "2026-12-16"
   },
   {
    "url": "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0448.phi001.perseus-lat2:1.18/",
    "keys": [
     "caesar-gallic-war-scaife"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "The operation was aborted due to timeout",
+   "since": "2026-12-16"
   },
   {
    "url": "https://scholarlypublications.universiteitleiden.nl/handle/1887/13139",
@@ -2227,10 +2227,10 @@
    "keys": [
     "skaldic-teaching-hymiskvida"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "since": "2026-12-16"
   },
   {
    "url": "https://skaldic.org/m.php?p=teachtext&i=2725",
