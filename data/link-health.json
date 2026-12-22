@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-16",
+ "checked": "2026-12-22",
  "summary": {
   "total": 600,
-  "ok": 344,
-  "blocked": 217,
-  "unreachable": 31,
-  "broken": 8
+  "ok": 355,
+  "blocked": 216,
+  "unreachable": 22,
+  "broken": 7
  },
  "results": [
   {
@@ -373,140 +373,140 @@
    "keys": [
     "bosworth-toller-feond"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "since": "2026-12-16"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://bosworthtoller.com/10320",
    "keys": [
     "bosworth-toller-feogan"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "since": "2026-12-16"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://bosworthtoller.com/10363",
    "keys": [
     "bosworth-toller-feon-hate"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "since": "2026-12-16"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://bosworthtoller.com/12314",
    "keys": [
     "bosworth-toller-freon"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "since": "2026-12-16"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://bosworthtoller.com/12316",
    "keys": [
     "bosworth-toller-freond"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "since": "2026-12-16"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://bosworthtoller.com/13997",
    "keys": [
     "bt-gecynd"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "since": "2026-12-16"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://bosworthtoller.com/18957",
    "keys": [
     "bosworth-toller-hete"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "since": "2026-12-16"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://bosworthtoller.com/42433",
    "keys": [
     "bt-cyning"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "since": "2026-12-16"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://bosworthtoller.com/47571",
    "keys": [
     "bt-gecynde"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "since": "2026-12-16"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://bosworthtoller.com/52655",
    "keys": [
     "bosworth-toller-hlaf"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "since": "2026-12-16"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://bosworthtoller.com/5275",
    "keys": [
     "bosworth-toller-bryd"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "since": "2026-12-16"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://bosworthtoller.com/54831",
    "keys": [
     "bt-lufu"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "since": "2026-12-16"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://bosworthtoller.com/6361",
    "keys": [
     "bt-cliewen"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "since": "2026-12-16"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://bosworthtoller.com/7096",
    "keys": [
     "bt-cynn"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "since": "2026-12-16"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://brill.com/display/serial/LEIE",
@@ -514,7 +514,7 @@
     "leiden-ieed"
    ],
    "status": "blocked",
-   "http": 405,
+   "http": 403,
    "error": "",
    "since": null
   },
@@ -524,7 +524,7 @@
     "kroonen-2013-fijen-fijand"
    ],
    "status": "blocked",
-   "http": 405,
+   "http": 403,
    "error": "",
    "since": null
   },
@@ -534,7 +534,7 @@
     "kroonen-2013"
    ],
    "status": "blocked",
-   "http": 405,
+   "http": 403,
    "error": "",
    "since": null
   },
@@ -713,10 +713,10 @@
    "keys": [
     "tio-saenz-old-english-weak-verbs"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "ECONNRESET",
+   "since": "2026-12-22"
   },
   {
    "url": "https://dictionary.choctaw.org/en/word?word=Bo%CC%81k",
@@ -843,10 +843,10 @@
    "keys": [
     "loureiro-porto-kind-of"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "since": "2026-12-22"
   },
   {
    "url": "https://ebeowulf.uky.edu/",
@@ -1123,10 +1123,10 @@
    "keys": [
     "wiese-sanskrit-ie"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "since": "2026-12-22"
   },
   {
    "url": "https://hdl.handle.net/11577/2487804",
@@ -1223,10 +1223,10 @@
    "keys": [
     "nikl-kimchi"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "since": "2026-12-22"
   },
   {
    "url": "https://languagemuseum.ca/wp-content/uploads/2022/12/indigenous_languages_in_canada_0.pdf",
@@ -1243,10 +1243,10 @@
    "keys": [
     "vasmer-russian-chay"
    ],
-   "status": "broken",
-   "http": 404,
+   "status": "ok",
+   "http": 200,
    "error": "",
-   "since": "2026-12-16"
+   "since": null
   },
   {
    "url": "https://lexiconpoeticum.org/gefin/q.php?p=lp/words/word/20430",
@@ -1644,10 +1644,10 @@
    "keys": [
     "mhdwb-hetzen"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "The operation was aborted due to timeout",
+   "since": "2026-12-22"
   },
   {
    "url": "https://museum-publications.australian.museum/media/dd/Uploads/Documents/30384/AMS368_V13-11_lowres.c5a1be6.pdf",
@@ -1724,10 +1724,10 @@
    "keys": [
     "cleasby-vigfusson-fjandi"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "since": "2026-11-22"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://old-norwegian-dictionary.vercel.app/word/fja",
@@ -2117,8 +2117,8 @@
    "keys": [
     "peru-minedu-quechua-llama"
    ],
-   "status": "blocked",
-   "http": 403,
+   "status": "ok",
+   "http": 200,
    "error": "",
    "since": null
   },
@@ -2187,20 +2187,20 @@
    "keys": [
     "scaife-iliad-1-445-kede"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "The operation was aborted due to timeout",
-   "since": "2026-12-16"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0448.phi001.perseus-lat2:1.18/",
    "keys": [
     "caesar-gallic-war-scaife"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "The operation was aborted due to timeout",
-   "since": "2026-12-16"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://scholarlypublications.universiteitleiden.nl/handle/1887/13139",
@@ -2227,10 +2227,10 @@
    "keys": [
     "skaldic-teaching-hymiskvida"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
-   "since": "2026-12-16"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://skaldic.org/m.php?p=teachtext&i=2725",
@@ -2297,10 +2297,10 @@
    "keys": [
     "spraakbanken-soderwall-metadata"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "ECONNREFUSED",
+   "since": "2026-12-22"
   },
   {
    "url": "https://starlingdb.org/cgi-bin/etymology.cgi?root=config&basename=%2Fdata%2Fie%2Fgermet&text_number=346&single=1",
@@ -2438,10 +2438,10 @@
    "keys": [
     "wehewehe-kapu"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "since": "2026-12-22"
   },
   {
    "url": "https://woerterbuchnetz.de/?sigle=BMZ&lemid=H00608",
@@ -5756,20 +5756,20 @@
    "keys": [
     "uppsala-codex-argenteus-history"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "The operation was aborted due to timeout",
+   "since": "2026-12-22"
   },
   {
    "url": "https://www.voluspa.org/literal/lokasenna.htm",
    "keys": [
     "voluspa-lokasenna"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "since": "2026-12-22"
   },
   {
    "url": "https://www.wales.ac.uk/sites/uw/files/2024-11/Celto-Germanic2020.pdf",
