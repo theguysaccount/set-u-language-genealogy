@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-22",
+ "checked": "2026-12-29",
  "summary": {
   "total": 600,
-  "ok": 355,
-  "blocked": 216,
-  "unreachable": 22,
-  "broken": 7
+  "ok": 365,
+  "blocked": 220,
+  "unreachable": 11,
+  "broken": 4
  },
  "results": [
   {
@@ -213,100 +213,100 @@
    "keys": [
     "scaife-lsj-etymos"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "ECONNRESET",
-   "since": "2026-12-16"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n57070/",
    "keys": [
     "perseus-atlas-lsj-kedos"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "ECONNRESET",
-   "since": "2026-12-16"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n57073/",
    "keys": [
     "perseus-atlas-lsj-kedo"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "ECONNRESET",
-   "since": "2026-12-16"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionary-entries.atlas_v1:lat.ls.perseus-eng2-n21026/",
    "keys": [
     "ls-hostis"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "ECONNRESET",
-   "since": "2026-12-16"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionaries.v1%3Alsj-n43264/",
    "keys": [
     "scaife-lsj-etetymia"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "ECONNRESET",
-   "since": "2026-12-16"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionaries.v1%3Alsj-n43265/",
    "keys": [
     "scaife-lsj-etetymos"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "ECONNRESET",
-   "since": "2026-12-16"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionaries.v1%3Alsj-n90433/",
    "keys": [
     "perseus-lsj-prosopon"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "ECONNRESET",
-   "since": "2026-12-16"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionary-entries.atlas_v1%3Alat.ls.perseus-eng2-n21059/",
    "keys": [
     "scaife-ls-humilitas"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "ECONNRESET",
-   "since": "2026-12-16"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionary-entries.atlas_v1%3Alat.ls.perseus-eng2-n41625/",
    "keys": [
     "scaife-ls-rex"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "ECONNRESET",
-   "since": "2026-12-16"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://atlas.perseus.tufts.edu/nodes/urn:cts:greekLit:tlg0012.tlg002.perseus-grc2:3.122/",
    "keys": [
     "scaife-cunliffe-eteos"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "ECONNRESET",
-   "since": "2026-12-16"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://awb.saw-leipzig.de/?sigle=AWB&lemid=F00932",
@@ -514,7 +514,7 @@
     "leiden-ieed"
    ],
    "status": "blocked",
-   "http": 403,
+   "http": 405,
    "error": "",
    "since": null
   },
@@ -524,7 +524,7 @@
     "kroonen-2013-fijen-fijand"
    ],
    "status": "blocked",
-   "http": 403,
+   "http": 405,
    "error": "",
    "since": null
   },
@@ -534,7 +534,7 @@
     "kroonen-2013"
    ],
    "status": "blocked",
-   "http": 403,
+   "http": 405,
    "error": "",
    "since": null
   },
@@ -749,14 +749,14 @@
    "since": null
   },
   {
-   "url": "https://dil.ie/about",
+   "url": "https://dil.ie/about.html",
    "keys": [
     "edil-about-method"
    ],
-   "status": "broken",
-   "http": 404,
+   "status": "ok",
+   "http": 200,
    "error": "",
-   "since": "2026-11-22"
+   "since": null
   },
   {
    "url": "https://dle.rae.es/aguacate",
@@ -843,10 +843,10 @@
    "keys": [
     "loureiro-porto-kind-of"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "since": "2026-12-22"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://ebeowulf.uky.edu/",
@@ -1123,18 +1123,18 @@
    "keys": [
     "wiese-sanskrit-ie"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "since": "2026-12-22"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://hdl.handle.net/11577/2487804",
    "keys": [
     "meli-kuningaz"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "blocked",
+   "http": 403,
    "error": "",
    "since": null
   },
@@ -1153,10 +1153,10 @@
    "keys": [
     "kaczynska-2013-lex"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "broken",
+   "http": 502,
    "error": "",
-   "since": null
+   "since": "2026-12-29"
   },
   {
    "url": "https://iecor.clld.org/cognatesets/1529",
@@ -1193,8 +1193,8 @@
    "keys": [
     "dinapoli-persona"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "blocked",
+   "http": 403,
    "error": "",
    "since": null
   },
@@ -1203,10 +1203,10 @@
    "keys": [
     "ylikoski-kiuas"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "since": "2026-12-29"
   },
   {
    "url": "https://kotus.fi/sana/sauna/",
@@ -1223,10 +1223,10 @@
    "keys": [
     "nikl-kimchi"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "since": "2026-12-22"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://languagemuseum.ca/wp-content/uploads/2022/12/indigenous_languages_in_canada_0.pdf",
@@ -1283,10 +1283,10 @@
    "keys": [
     "buma-brokmer-hatia-atia"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "broken",
+   "http": 503,
    "error": "",
-   "since": null
+   "since": "2026-12-29"
   },
   {
    "url": "https://logeion.uchicago.edu/%CE%BB%CE%AD%CE%B3%CF%89",
@@ -1644,10 +1644,10 @@
    "keys": [
     "mhdwb-hetzen"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "The operation was aborted due to timeout",
-   "since": "2026-12-22"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://museum-publications.australian.museum/media/dd/Uploads/Documents/30384/AMS368_V13-11_lowres.c5a1be6.pdf",
@@ -1724,10 +1724,10 @@
    "keys": [
     "cleasby-vigfusson-fjandi"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "since": "2026-12-29"
   },
   {
    "url": "https://old-norwegian-dictionary.vercel.app/word/fja",
@@ -1927,10 +1927,10 @@
    "keys": [
     "oqaasileriffik-qajaq"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "redirect count exceeded",
+   "since": "2026-12-29"
   },
   {
    "url": "https://ordnet.dk/ddo/ordbog/fjende",
@@ -2117,8 +2117,8 @@
    "keys": [
     "peru-minedu-quechua-llama"
    ],
-   "status": "ok",
-   "http": 200,
+   "status": "blocked",
+   "http": 403,
    "error": "",
    "since": null
   },
@@ -2177,10 +2177,10 @@
    "keys": [
     "mw-sanskrit-rajan"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "since": "2026-12-29"
   },
   {
    "url": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0012.tlg001.perseus-grc2:1.445/",
@@ -2227,10 +2227,10 @@
    "keys": [
     "skaldic-teaching-hymiskvida"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "since": "2026-12-29"
   },
   {
    "url": "https://skaldic.org/m.php?p=teachtext&i=2725",
@@ -2297,10 +2297,10 @@
    "keys": [
     "spraakbanken-soderwall-metadata"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "ECONNREFUSED",
-   "since": "2026-12-22"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://starlingdb.org/cgi-bin/etymology.cgi?root=config&basename=%2Fdata%2Fie%2Fgermet&text_number=346&single=1",
@@ -2353,14 +2353,14 @@
    "since": null
   },
   {
-   "url": "https://texts.alpheios.net/text/urn:cts:latinLit:phi0690.phi003.perseus-lat2",
+   "url": "https://texts.alpheios.net/text/urn:cts:latinLit:phi0690.phi003.perseus-lat2/passage",
    "keys": [
     "vergil-aeneid-perseus-lat2"
    ],
-   "status": "broken",
-   "http": 404,
+   "status": "ok",
+   "http": 200,
    "error": "",
-   "since": "2026-11-22"
+   "since": null
   },
   {
    "url": "https://theses.ncl.ac.uk/jspui/handle/10443/157",
@@ -2434,14 +2434,24 @@
    "since": null
   },
   {
+   "url": "https://web.archive.org/web/20220427133325/https://www.up.ac.za/media/shared/82/Thinking%20Africa/Update%20Sep%202019/ubuntu-curating-the-archive-text.zp180337.pdf",
+   "keys": [
+    "praeg-magadla-ubuntu"
+   ],
+   "status": "blocked",
+   "http": 429,
+   "error": "",
+   "since": null
+  },
+  {
    "url": "https://wehe.hilo.hawaii.edu/?q=kapu",
    "keys": [
     "wehewehe-kapu"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "since": "2026-12-22"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://woerterbuchnetz.de/?sigle=BMZ&lemid=H00608",
@@ -3192,14 +3202,14 @@
    "since": null
   },
   {
-   "url": "https://www.cnrtl.fr/etymologie/candidate//0",
+   "url": "https://www.cnrtl.fr/etymologie/candidat",
    "keys": [
     "cnrtl-candidate"
    ],
-   "status": "broken",
-   "http": 404,
+   "status": "ok",
+   "http": 200,
    "error": "",
-   "since": "2026-11-22"
+   "since": null
   },
   {
    "url": "https://www.cnrtl.fr/etymologie/humiliation",
@@ -3516,10 +3526,10 @@
    "keys": [
     "erara-harris-lexicon-1704"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "since": "2026-12-29"
   },
   {
    "url": "https://www.etymologiebank.nl/trefwoord/vriend",
@@ -3886,10 +3896,10 @@
    "keys": [
     "lwl-heliand-cgm25-transcription"
    ],
-   "status": "ok",
-   "http": 200,
-   "error": "",
-   "since": null
+   "status": "unreachable",
+   "http": 0,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "since": "2026-12-29"
   },
   {
    "url": "https://www.merriam-webster.com/dictionary/-logy",
@@ -5742,34 +5752,24 @@
    "since": null
   },
   {
-   "url": "https://www.up.ac.za/media/shared/82/Thinking%20Africa/Update%20Sep%202019/ubuntu-curating-the-archive-text.zp180337.pdf",
-   "keys": [
-    "praeg-magadla-ubuntu"
-   ],
-   "status": "broken",
-   "http": 404,
-   "error": "",
-   "since": "2026-11-22"
-  },
-  {
    "url": "https://www.uu.se/en/library/visit-and-contact/exhibitions/codex-argenteus/the-history-of-codex-argenteus",
    "keys": [
     "uppsala-codex-argenteus-history"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "The operation was aborted due to timeout",
-   "since": "2026-12-22"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://www.voluspa.org/literal/lokasenna.htm",
    "keys": [
     "voluspa-lokasenna"
    ],
-   "status": "unreachable",
-   "http": 0,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "since": "2026-12-22"
+   "status": "ok",
+   "http": 200,
+   "error": "",
+   "since": null
   },
   {
    "url": "https://www.wales.ac.uk/sites/uw/files/2024-11/Celto-Germanic2020.pdf",
@@ -6003,14 +6003,14 @@
    "since": null
   },
   {
-   "url": "https://www.wulfila.be/lib/streitberg/1910/pdf/streitberg1910_1.pdf",
+   "url": "https://www.wulfila.be/lib/streitberg/1910/pdf/Streitberg1910.pdf",
    "keys": [
     "streitberg-hatis"
    ],
-   "status": "broken",
-   "http": 404,
+   "status": "ok",
+   "http": 200,
    "error": "",
-   "since": "2026-11-22"
+   "since": null
   },
   {
    "url": "https://www.wulfila.be/lib/streitberg/1910/text/html/#P055.14",
